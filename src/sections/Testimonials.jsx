@@ -4,33 +4,33 @@ import { useState } from "react";
 const testimonials = [
   {
     quote:
-      "Pedro is one of the most talented engineers I've worked with. His attention to detail and ability to translate complex requirements into elegant solutions is remarkable.",
+      "Isreal built a custom Beehiiv and Zapier automation that saved us 10+ hours of manual work every single week. His analytical engineering approach and prompt communication were top-notch.",
     author: "Sarah Chen",
-    role: "CTO, Tech Innovators Inc.",
+    role: "Founder, GrowthMedia",
     avatar:
       "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop",
   },
   {
     quote:
-      "Working with Pedro was a game-changer for our project. He delivered ahead of schedule with code quality that set a new standard for our team.",
+      "As a freelance frontend developer, Isreal delivered a pixel-perfect Next.js and Tailwind website ahead of schedule. The quality of his code and his attention to detail were outstanding.",
     author: "Michael Rodriguez",
-    role: "Product Manager, Digital Solutions",
+    role: "Product Lead, BuildFast Studios",
     avatar:
       "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
   },
   {
     quote:
-      "Pedro's expertise in React and TypeScript helped us rebuild our entire frontend in record time. His architectural decisions continue to pay dividends.",
+      "Isreal's automation workflows using n8n and Zapier connected our lead capture systems flawlessly. His engineering background really shows in how he structures logic and solves edge cases.",
     author: "Emily Watson",
-    role: "Engineering Lead, StartUp Labs",
+    role: "Operations Lead, AutomateX",
     avatar:
       "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop",
   },
   {
     quote:
-      "Not only is Pedro technically brilliant, but he's also a fantastic communicator and team player. He elevated everyone around him.",
+      "Not only is Isreal an excellent React developer, but his ability to bridge the gap between frontend UI and backend workflows makes him a highly valuable asset to any project.",
     author: "David Kim",
-    role: "CEO, Innovation Hub",
+    role: "CEO, TechLaunch Studio",
     avatar:
       "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop",
   },

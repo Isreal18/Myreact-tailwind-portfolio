@@ -1,38 +1,29 @@
 const experiences = [
   {
-    period: "2022 — Present",
-    role: "Senior Frontend Engineer",
-    company: "Tech Innovators Inc.",
+    period: "2025 — Present",
+    role: "AI Automation Developer",
+    company: "Freelance",
     description:
-      "Leading frontend architecture for a suite of fintech products. Implemented micro-frontend architecture, reduced bundle size by 40%, and mentored a team of 5 developers.",
-    technologies: ["React", "TypeScript", "Next.js", "GraphQL"],
+      "Design and implement custom AI-driven automated workflows. Integrate newsletter marketing automations using Beehiiv and connect platforms with Zapier and n8n to optimize operational workflows.",
+    technologies: ["Zapier", "Beehiiv", "n8n", "AI Integration"],
     current: true,
   },
   {
-    period: "2020 — 2022",
-    role: "Frontend Engineer",
-    company: "Digital Solutions Co.",
-    description:
-      "Built and maintained multiple React applications for enterprise clients. Introduced automated testing practices that improved code coverage to 85%.",
-    technologies: ["React", "Redux", "Jest", "Cypress"],
-    current: false,
-  },
-  {
-    period: "2019 — 2020",
-    role: "Junior Developer",
-    company: "StartUp Labs",
-    description:
-      "Contributed to the development of a SaaS platform from MVP to production. Collaborated with designers to implement pixel-perfect UI components.",
-    technologies: ["React", "Node.js", "MongoDB", "AWS"],
-    current: false,
-  },
-  {
-    period: "2018 — 2019",
-    role: "Freelance Developer",
+    period: "2024 — Present",
+    role: "Freelance Frontend Developer",
     company: "Self-Employed",
     description:
-      "Delivered custom web solutions for small businesses and startups. Built 15+ websites and applications, handling everything from design to deployment.",
-    technologies: ["JavaScript", "PHP", "WordPress", "MySQL"],
+      "Develop high-performance, responsive web interfaces and customized web templates. Focus on modern layouts, modular UI components, and seamless integrations.",
+    technologies: ["React", "Next.js", "Tailwind CSS", "Vite"],
+    current: true,
+  },
+  {
+    period: "2022 — Present",
+    role: "Engineering Student",
+    company: "Metallurgical & Materials Engineering",
+    description:
+      "Studying systems modeling, materials optimization, and analytical research. Applying engineering problem-solving methodologies and statistical analytics to code architecture and automation flows.",
+    technologies: ["Data Analysis", "Process Optimization", "Systems Logic"],
     current: false,
   },
 ];
@@ -70,8 +61,7 @@ export const Experience = () => {
             className="text-muted-foreground
            animate-fade-in animation-delay-200"
           >
-            A timeline of my professional growth, from curious beginner to
-            senior engineer leading teams and building products at scale.
+            A timeline of my academic background and hands-on work in frontend development and workflow automation.
           </p>
         </div>
 
